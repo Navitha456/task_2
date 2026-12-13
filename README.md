@@ -1,62 +1,61 @@
-Task 1: Data Cleaning and Preprocessing
+Task 2: Data Visualization and Storytelling
 
 Project Overview
 
-This project focuses on cleaning and preprocessing a customer personality dataset using Python and Pandas.
+This project focuses on analyzing and visualizing the Inc5000 Companies dataset using Microsoft Power BI. The objective is to create meaningful visualizations that communicate business performance, company growth, revenue distribution, and workforce insights.
 
-The objective is to improve data quality by handling missing values, checking duplicate records, standardizing categorical values, converting date columns, and preparing a cleaned dataset for further analysis.
+Objective
 
-Tools and Technologies
+To transform company data into interactive and easy-to-understand visualizations and present meaningful business insights through a Power BI dashboard.
 
-- Python
-- Pandas
-- VS Code
+Dataset Description
+
+- Dataset: Inc5000 Companies
+- Total Companies: Approximately 5,000
+- Format: CSV
+- Important Columns Used:
+  - "company" – Company name
+  - "industry" – Business industry
+  - "revenue" – Company revenue
+  - "growth" – Company growth
+  - "rank" – Company ranking
+  - "workers" – Number of workers
+  - "state_l" – State name
+
+Tools Used
+
+- Microsoft Power BI Desktop
 - CSV Dataset
 
-Dataset Information
+Visualizations Created
 
-- Dataset: Customer Personality Analysis
-- Total Records: 2,240
-- Total Columns: 29
+1. Total Revenue: Displays the combined revenue of the companies.
+2. Total Companies: Shows the number of companies in the dataset.
+3. Average Growth by Industry: Compares average company growth across different industries.
+4. Revenue by State: Shows revenue distribution across states.
+5. Total Workers by Industry: Compares the workforce across industries.
+6. Top 10 Companies by Revenue: Identifies the companies with the highest revenue.
+7. Company Performance Table: Displays company ranking, name, industry, revenue, and growth.
 
-Data Cleaning Steps
+Dashboard Highlights
 
-1. Loaded the original dataset using Pandas.
-2. Checked the dataset structure and column names.
-3. Identified 24 missing values in the Income column.
-4. Replaced missing Income values using the median.
-5. Checked duplicate records. No duplicates were found.
-6. Standardized Marital_Status by replacing Alone with Single.
-7. Converted Dt_Customer into datetime format.
-8. Standardized column names to lowercase.
-9. Verified missing values and duplicate records after cleaning.
-10. Exported the cleaned dataset into a new CSV file.
+- Total revenue displayed: approximately 215 billion.
+- Total companies displayed: approximately 5,000.
+- Industry-wise growth comparison.
+- State-wise revenue analysis.
+- Industry-wise workforce analysis.
+- Company performance comparison.
 
-Final Results
+Key Learning Outcomes
 
-- Missing values after cleaning: 0
-- Duplicate records: 0
-- Final dataset size: 2,240 rows × 29 columns
-- Output file: Cleaned_Customer_Data.csv
-
-Project Files
-
-- data_cleaning.py – Python code for cleaning the dataset.
-- Customer_Data.csv.csv – Original dataset.
-- Cleaned_Customer_Data.csv – Cleaned dataset.
-
-How to Run
-
-1. Install Python.
-
-2. Install Pandas using:
-   
-   "pip install pandas"
-
-3. Run the Python script:
-   
-   "python data_cleaning.py"
+- Understanding data visualization concepts.
+- Selecting appropriate charts for different types of data.
+- Creating and formatting a dashboard in Power BI.
+- Comparing business performance across industries and states.
+- Presenting data in a meaningful and understandable way.
 
 Conclusion
 
-The dataset was successfully cleaned and preprocessed using Python Pandas. The cleaned dataset is ready for further data analysis.
+This project demonstrates how Power BI can be used to transform company data into meaningful visualizations. The dashboard provides an overview of company revenue, growth, industry performance, state-wise distribution, and workforce information.
+
+The project helped develop practical skills in data visualization, dashboard design, and business storytelling.
